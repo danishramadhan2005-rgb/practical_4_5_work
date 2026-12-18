@@ -1,0 +1,32 @@
+:root { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; color: #1f2937; background: #f3f4f6; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+nav { display: flex; gap: 16px; align-items: center; background: #111827; padding: 12px 24px; }
+nav a { color: #e5e7eb; text-decoration: none; font-size: 14px; }
+nav a:hover { color: #fff; }
+nav .brand { font-weight: 700; color: #34d399; margin-right: 12px; }
+nav .spacer { flex: 1; }
+nav button { background: transparent; color: #e5e7eb; border: 1px solid #4b5563; border-radius: 6px; padding: 4px 10px; cursor: pointer; }
+main { max-width: 980px; margin: 24px auto; padding: 0 16px; }
+.card { background: #fff; border-radius: 10px; padding: 20px 24px; margin-bottom: 20px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+h1 { font-size: 22px; margin: 0 0 16px; } h2 { font-size: 17px; margin: 0 0 12px; }
+label { display: block; font-size: 13px; color: #4b5563; margin: 10px 0 4px; }
+input, select { width: 100%; padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 14px; }
+button.primary { margin-top: 14px; background: #059669; color: #fff; border: 0; border-radius: 6px; padding: 9px 16px; font-size: 14px; cursor: pointer; }
+button.primary:disabled { background: #9ca3af; cursor: default; }
+button.small { padding: 4px 10px; border-radius: 5px; border: 1px solid #d1d5db; background: #fff; cursor: pointer; font-size: 12px; margin-right: 4px; }
+.msg { margin-top: 12px; padding: 9px 12px; border-radius: 6px; font-size: 14px; }
+.msg.error { background: #fee2e2; color: #991b1b; } .msg.ok { background: #d1fae5; color: #065f46; } .msg.warn { background: #fef3c7; color: #92400e; }
+.narrow { max-width: 420px; margin: 0 auto; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
+th { color: #6b7280; font-weight: 600; }
+.badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 12px; background: #e5e7eb; }
+.badge.completed, .badge.info, .badge.active { background: #d1fae5; color: #065f46; }
+.badge.review, .badge.medium, .badge.low { background: #fef3c7; color: #92400e; }
+.badge.blocked, .badge.high, .badge.critical, .badge.frozen, .badge.rejected { background: #fee2e2; color: #991b1b; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.stat { background: #f9fafb; border-radius: 8px; padding: 12px; } .stat b { display: block; font-size: 22px; }
+.balance { font-size: 28px; font-weight: 700; }
+.reasons { font-size: 12px; color: #6b7280; margin: 4px 0 0; padding-left: 16px; }
+.row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
